@@ -1,0 +1,56 @@
+{
+ "headlineKo": "API 공정밸리데이션·시험법 밸리데이션 미실시, 정제수 TOC 미시험",
+ "summaryKo": "FDA는 인도 Gujarat 소재 원료의약품(API) 제조소 Cohesion Biotec Private Limited를 현장 실사하지 않았습니다. 대신 FD&C Act 704(a)(4)에 따라 2026년 1월 20일 기록 제출을 요구했고, 회사가 낸 기록을 검토했습니다. 검토 결과 CGMP 위반 3건이 지적됐습니다. 약국 조제용 API의 공정밸리데이션 미실시, 분석·미생물 시험법의 밸리데이션·검증 미실시, 원료 시험 부적절(정제수 TOC 시험 누락)입니다. 회사는 공정밸리데이션과 시험법 밸리데이션을 했느냐는 질문에 모두 \"No\"라고 답했습니다. FDA는 2026년 10월 27일 이 회사의 모든 의약품을 수입경보 66-40에 올렸고, 미국 시장 제조를 재개하려면 CGMP 컨설턴트를 고용하라고 권고했습니다.",
+ "inspectionStart": "",
+ "inspectionEnd": "",
+ "facility": "Survey No.1112/002, Opp. Shreeji Plastic, Ta. Kadi, District Mehsana, Village Ghumasan, Mehsana 382705, Gujarat, India",
+ "form483ResponseDate": "",
+ "violations": [
+  {
+   "no": 1,
+   "cfr": "",
+   "area": "제조·공정관리",
+   "titleKo": "API 상업 유통 전 공정밸리데이션 미실시",
+   "detailKo": "회사는 약국 조제용 API((비공개) 포함)를 제조합니다. 그런데 미국 시장에 상업 유통하기 전에 공정밸리데이션을 했다는 것을 보여주지 못했습니다. 공정밸리데이션을 했느냐는 FDA 질문에 회사는 \"No\"라고 답했습니다. FDA는 상업 유통 전에 공정 적격성 평가(PQ) 연구를 성공적으로 마쳐야 하고, 그 뒤에도 제품 수명주기 동안 공정 성능과 품질을 계속 감시해야 한다고 밝혔습니다.",
+   "responseKo": "",
+   "dataIntegrity": false
+  },
+  {
+   "no": 2,
+   "cfr": "",
+   "area": "시험·QC",
+   "titleKo": "분석·미생물 시험법의 밸리데이션 또는 검증 미실시",
+   "detailKo": "회사는 이 제조소 의약품의 품질을 평가하는 분석·미생물 시험법이 적합하다는 것을 보여주지 못했습니다. 분석법 밸리데이션이나 검증을 했느냐는 FDA 질문에 회사는 \"No\"라고 답했습니다.",
+   "responseKo": "",
+   "dataIntegrity": false
+  },
+  {
+   "no": 3,
+   "cfr": "",
+   "area": "원자재·공급자",
+   "titleKo": "원료 규격·시험 부적절(정제수 TOC 시험 누락)",
+   "detailKo": "회사는 원료를 적절히 시험했다는 것을 보여주지 못했습니다. 예를 들어 회사가 제출한 시험성적서(CoA)에 정제수의 총유기탄소(TOC) 시험이 제대로 들어 있지 않았습니다. 이처럼 시험이 부족하면, 원료가 제조에 쓰이기 전에 규격에 맞는다는 과학적 근거가 없게 됩니다.",
+   "responseKo": "",
+   "dataIntegrity": false
+  }
+ ],
+ "flags": {
+  "importAlert": "66-40 (2026-10-27)",
+  "recall": false,
+  "consultantRecommended": true,
+  "productionSuspended": false,
+  "refusedInspection": false,
+  "postWarningMeeting": false
+ },
+ "keywordsKo": [
+  "704(a)(4) 기록검토",
+  "공정밸리데이션",
+  "시험법 밸리데이션",
+  "정제수 TOC",
+  "ICH Q7",
+  "수입경보 66-40"
+ ],
+ "id": "cohesion-biotec-private-limited-738033-11232026",
+ "extractedAt": "2026-12-01T20:20:17Z",
+ "sourceChars": 8229
+}
