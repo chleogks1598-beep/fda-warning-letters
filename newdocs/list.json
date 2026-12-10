@@ -11,17 +11,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "siavoshi-inc-dba-drbrainrx-736490-11242026",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/siavoshi-inc-dba-drbrainrx-736490-11242026",
-  "postedDate": "2026-12-08",
-  "letterDate": "2026-11-24",
-  "company": "Siavoshi, Inc. dba DrBrainRX",
-  "office": "Center for Drug Evaluation and Research (CDER)",
-  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "script-solutions-llc-together-dtg-ii-plc-dba-beyondmd-736485-11242026",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/script-solutions-llc-together-dtg-ii-plc-dba-beyondmd-736485-11242026",
   "postedDate": "2026-12-08",
@@ -33,13 +22,24 @@
   "closeoutDate": ""
  },
  {
-  "id": "california-trim-clinic-736487-11242026",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/california-trim-clinic-736487-11242026",
+  "id": "siavoshi-inc-dba-drbrainrx-736490-11242026",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/siavoshi-inc-dba-drbrainrx-736490-11242026",
   "postedDate": "2026-12-08",
   "letterDate": "2026-11-24",
-  "company": "California Trim Clinic",
+  "company": "Siavoshi, Inc. dba DrBrainRX",
   "office": "Center for Drug Evaluation and Research (CDER)",
   "subject": "False & Misleading Claims/Misbranded (Telehealth)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "orion-medical-solutions-llc-737627-10272026",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/orion-medical-solutions-llc-737627-10272026",
+  "postedDate": "2026-12-08",
+  "letterDate": "2026-10-27",
+  "company": "Orion Medical Solutions, LLC",
+  "office": "Center for Devices and Radiological Health",
+  "subject": "Medical Device/Adulterated/Misbranded/Lacks PMA and/or 510(k)",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -77,11 +77,55 @@
   "closeoutDate": ""
  },
  {
+  "id": "ganesh-properties-llc-734647-07212026",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ganesh-properties-llc-734647-07212026",
+  "postedDate": "2026-12-08",
+  "letterDate": "2026-07-21",
+  "company": "Ganesh Properties, LLC",
+  "office": "Office of Inspections and Investigations",
+  "subject": "Foreign Supplier Verification Program (FSVP)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
   "id": "omnirx-736504-11242026",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/omnirx-736504-11242026",
   "postedDate": "2026-12-08",
   "letterDate": "2026-11-24",
   "company": "OmniRx",
+  "office": "Center for Drug Evaluation and Research (CDER)",
+  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "california-trim-clinic-736487-11242026",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/california-trim-clinic-736487-11242026",
+  "postedDate": "2026-12-08",
+  "letterDate": "2026-11-24",
+  "company": "California Trim Clinic",
+  "office": "Center for Drug Evaluation and Research (CDER)",
+  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "helimeds-736499-11242026",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/helimeds-736499-11242026",
+  "postedDate": "2026-12-08",
+  "letterDate": "2026-11-24",
+  "company": "HeliMeds",
+  "office": "Center for Drug Evaluation and Research (CDER)",
+  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "readyrx-736511-11242026",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/readyrx-736511-11242026",
+  "postedDate": "2026-12-08",
+  "letterDate": "2026-11-24",
+  "company": "ReadyRx",
   "office": "Center for Drug Evaluation and Research (CDER)",
   "subject": "False & Misleading Claims/Misbranded (Telehealth)",
   "responseDate": "",
@@ -121,99 +165,11 @@
   "closeoutDate": ""
  },
  {
-  "id": "helimeds-736499-11242026",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/helimeds-736499-11242026",
-  "postedDate": "2026-12-08",
-  "letterDate": "2026-11-24",
-  "company": "HeliMeds",
-  "office": "Center for Drug Evaluation and Research (CDER)",
-  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "good-life-meds-736497-11242026",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/good-life-meds-736497-11242026",
-  "postedDate": "2026-12-08",
-  "letterDate": "2026-11-24",
-  "company": "Good Life Meds",
-  "office": "Center for Drug Evaluation and Research (CDER)",
-  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "orion-medical-solutions-llc-737627-10272026",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/orion-medical-solutions-llc-737627-10272026",
-  "postedDate": "2026-12-08",
-  "letterDate": "2026-10-27",
-  "company": "Orion Medical Solutions, LLC",
-  "office": "Center for Devices and Radiological Health",
-  "subject": "Medical Device/Adulterated/Misbranded/Lacks PMA and/or 510(k)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "ganesh-properties-llc-734647-07212026",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ganesh-properties-llc-734647-07212026",
-  "postedDate": "2026-12-08",
-  "letterDate": "2026-07-21",
-  "company": "Ganesh Properties, LLC",
-  "office": "Office of Inspections and Investigations",
-  "subject": "Foreign Supplier Verification Program (FSVP)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "pomegranate-health-736509-11242026",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pomegranate-health-736509-11242026",
-  "postedDate": "2026-12-08",
-  "letterDate": "2026-11-24",
-  "company": "Pomegranate Health",
-  "office": "Center for Drug Evaluation and Research (CDER)",
-  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "script-solutions-ii-llc-dba-team-wellcore-736522-11242026",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/script-solutions-ii-llc-dba-team-wellcore-736522-11242026",
-  "postedDate": "2026-12-08",
-  "letterDate": "2026-11-24",
-  "company": "Script Solutions II LLC dba Team Wellcore",
-  "office": "Center for Drug Evaluation and Research (CDER)",
-  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "readyrx-736511-11242026",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/readyrx-736511-11242026",
-  "postedDate": "2026-12-08",
-  "letterDate": "2026-11-24",
-  "company": "ReadyRx",
-  "office": "Center for Drug Evaluation and Research (CDER)",
-  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "formblends-736494-11242026",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/formblends-736494-11242026",
   "postedDate": "2026-12-08",
   "letterDate": "2026-11-24",
   "company": "FormBlends",
-  "office": "Center for Drug Evaluation and Research (CDER)",
-  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "wellmedr-llc-dba-wellmedr-736523-11242026",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/wellmedr-llc-dba-wellmedr-736523-11242026",
-  "postedDate": "2026-12-08",
-  "letterDate": "2026-11-24",
-  "company": "Wellmedr LLC dba Wellmedr.",
   "office": "Center for Drug Evaluation and Research (CDER)",
   "subject": "False & Misleading Claims/Misbranded (Telehealth)",
   "responseDate": "",
@@ -231,22 +187,22 @@
   "closeoutDate": ""
  },
  {
-  "id": "zyp-med-736524-11242026",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zyp-med-736524-11242026",
-  "postedDate": "2026-12-08",
-  "letterDate": "2026-11-24",
-  "company": "Zyp Med",
-  "office": "Center for Drug Evaluation and Research (CDER)",
-  "subject": "False or Misleading Claims/Misbranded (Telehealth)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "ellie-health-inc-dba-elliemd-736493-11242026",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ellie-health-inc-dba-elliemd-736493-11242026",
   "postedDate": "2026-12-08",
   "letterDate": "2026-11-24",
   "company": "Ellie Health, Inc. dba EllieMD",
+  "office": "Center for Drug Evaluation and Research (CDER)",
+  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "good-life-meds-736497-11242026",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/good-life-meds-736497-11242026",
+  "postedDate": "2026-12-08",
+  "letterDate": "2026-11-24",
+  "company": "Good Life Meds",
   "office": "Center for Drug Evaluation and Research (CDER)",
   "subject": "False & Misleading Claims/Misbranded (Telehealth)",
   "responseDate": "",
@@ -286,13 +242,13 @@
   "closeoutDate": ""
  },
  {
-  "id": "playtex-manufacturing-inc-738508-12012026",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/playtex-manufacturing-inc-738508-12012026",
+  "id": "pomegranate-health-736509-11242026",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pomegranate-health-736509-11242026",
   "postedDate": "2026-12-08",
-  "letterDate": "2026-12-01",
-  "company": "Playtex Manufacturing, Inc.",
+  "letterDate": "2026-11-24",
+  "company": "Pomegranate Health",
   "office": "Center for Drug Evaluation and Research (CDER)",
-  "subject": "CGMP/OTC Finished Pharmaceuticals/Adulterated",
+  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -308,11 +264,11 @@
   "closeoutDate": ""
  },
  {
-  "id": "kp-innovations-llc-dba-drwell-736491-11242026",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/kp-innovations-llc-dba-drwell-736491-11242026",
+  "id": "script-solutions-ii-llc-dba-team-wellcore-736522-11242026",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/script-solutions-ii-llc-dba-team-wellcore-736522-11242026",
   "postedDate": "2026-12-08",
   "letterDate": "2026-11-24",
-  "company": "KP Innovations, LLC dba DrWell",
+  "company": "Script Solutions II LLC dba Team Wellcore",
   "office": "Center for Drug Evaluation and Research (CDER)",
   "subject": "False & Misleading Claims/Misbranded (Telehealth)",
   "responseDate": "",
@@ -341,17 +297,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "effecty-llc-dba-effecty-736492-11242026",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/effecty-llc-dba-effecty-736492-11242026",
-  "postedDate": "2026-12-08",
-  "letterDate": "2026-11-24",
-  "company": "Effecty LLC dba Effecty",
-  "office": "Center for Drug Evaluation and Research (CDER)",
-  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "shun-shing-bean-sprouts-inc-731679-11062026",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/shun-shing-bean-sprouts-inc-731679-11062026",
   "postedDate": "2026-12-08",
@@ -359,6 +304,17 @@
   "company": "Shun Shing Bean Sprouts, Inc.",
   "office": "Human Foods Program",
   "subject": "Food/Prepared Packed or Held Under Insanitary Conditions/Adulterated",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "kp-innovations-llc-dba-drwell-736491-11242026",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/kp-innovations-llc-dba-drwell-736491-11242026",
+  "postedDate": "2026-12-08",
+  "letterDate": "2026-11-24",
+  "company": "KP Innovations, LLC dba DrWell",
+  "office": "Center for Drug Evaluation and Research (CDER)",
+  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -374,6 +330,28 @@
   "closeoutDate": ""
  },
  {
+  "id": "wellmedr-llc-dba-wellmedr-736523-11242026",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/wellmedr-llc-dba-wellmedr-736523-11242026",
+  "postedDate": "2026-12-08",
+  "letterDate": "2026-11-24",
+  "company": "Wellmedr LLC dba Wellmedr.",
+  "office": "Center for Drug Evaluation and Research (CDER)",
+  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "zyp-med-736524-11242026",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zyp-med-736524-11242026",
+  "postedDate": "2026-12-08",
+  "letterDate": "2026-11-24",
+  "company": "Zyp Med",
+  "office": "Center for Drug Evaluation and Research (CDER)",
+  "subject": "False or Misleading Claims/Misbranded (Telehealth)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
   "id": "avaloshass-llc-740933-11052026",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/avaloshass-llc-740933-11052026",
   "postedDate": "2026-12-08",
@@ -381,6 +359,28 @@
   "company": "Avaloshass LLC",
   "office": "Office of Inspections and Investigations",
   "subject": "Foreign Supplier Verification Program (FSVP)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "effecty-llc-dba-effecty-736492-11242026",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/effecty-llc-dba-effecty-736492-11242026",
+  "postedDate": "2026-12-08",
+  "letterDate": "2026-11-24",
+  "company": "Effecty LLC dba Effecty",
+  "office": "Center for Drug Evaluation and Research (CDER)",
+  "subject": "False & Misleading Claims/Misbranded (Telehealth)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "playtex-manufacturing-inc-738508-12012026",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/playtex-manufacturing-inc-738508-12012026",
+  "postedDate": "2026-12-08",
+  "letterDate": "2026-12-01",
+  "company": "Playtex Manufacturing, Inc.",
+  "office": "Center for Drug Evaluation and Research (CDER)",
+  "subject": "CGMP/OTC Finished Pharmaceuticals/Adulterated",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -7986,6 +7986,17 @@
   "closeoutDate": ""
  },
  {
+  "id": "celestapro-718613-11032025",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/celestapro-718613-11032025",
+  "postedDate": "2025-11-05",
+  "letterDate": "2025-11-03",
+  "company": "CelestaPro",
+  "office": "Center for Drug Evaluation and Research (CDER)",
+  "subject": "Unapproved New Drugs/Misbranded Botox",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
   "id": "korean-aesthetic-dba-korean-fillers-718842-11032025",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/korean-aesthetic-dba-korean-fillers-718842-11032025",
   "postedDate": "2025-11-05",
@@ -8019,33 +8030,22 @@
   "closeoutDate": ""
  },
  {
-  "id": "maypharm-718717-11032025",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/maypharm-718717-11032025",
-  "postedDate": "2025-11-05",
-  "letterDate": "2025-11-03",
-  "company": "Maypharm",
-  "office": "Center for Drug Evaluation and Research (CDER)",
-  "subject": "Unapproved New Drugs/Misbranded Botox",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "celestapro-718613-11032025",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/celestapro-718613-11032025",
-  "postedDate": "2025-11-05",
-  "letterDate": "2025-11-03",
-  "company": "CelestaPro",
-  "office": "Center for Drug Evaluation and Research (CDER)",
-  "subject": "Unapproved New Drugs/Misbranded Botox",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "cosmenic-718621-11032025",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cosmenic-718621-11032025",
   "postedDate": "2025-11-05",
   "letterDate": "2025-11-03",
   "company": "Cosmenic",
+  "office": "Center for Drug Evaluation and Research (CDER)",
+  "subject": "Unapproved New Drugs/Misbranded Botox",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "maypharm-718717-11032025",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/maypharm-718717-11032025",
+  "postedDate": "2025-11-05",
+  "letterDate": "2025-11-03",
+  "company": "Maypharm",
   "office": "Center for Drug Evaluation and Research (CDER)",
   "subject": "Unapproved New Drugs/Misbranded Botox",
   "responseDate": "",
@@ -16599,22 +16599,22 @@
   "closeoutDate": ""
  },
  {
-  "id": "mr-fog-switch-692105-09122024",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mr-fog-switch-692105-09122024",
+  "id": "mr-fog-dba-mr-fog-officials-692149-09122024",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mr-fog-dba-mr-fog-officials-692149-09122024",
   "postedDate": "2024-09-13",
   "letterDate": "2024-09-12",
-  "company": "Mr Fog Switch",
+  "company": "MR FOG d/b/a MR FOG Officials",
   "office": "Center for Tobacco Products",
   "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
   "responseDate": "",
   "closeoutDate": ""
  },
  {
-  "id": "mr-fog-dba-mr-fog-officials-692149-09122024",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mr-fog-dba-mr-fog-officials-692149-09122024",
+  "id": "mr-fog-switch-692105-09122024",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mr-fog-switch-692105-09122024",
   "postedDate": "2024-09-13",
   "letterDate": "2024-09-12",
-  "company": "MR FOG d/b/a MR FOG Officials",
+  "company": "Mr Fog Switch",
   "office": "Center for Tobacco Products",
   "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
   "responseDate": "",
@@ -16984,6 +16984,50 @@
   "closeoutDate": ""
  },
  {
+  "id": "anumed-international-llc-674310-08202024",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/anumed-international-llc-674310-08202024",
+  "postedDate": "2024-08-27",
+  "letterDate": "2024-08-20",
+  "company": "AnuMed International, LLC",
+  "office": "Center for Drug Evaluation and Research (CDER)",
+  "subject": "Finished Pharmaceutical/Unapproved New Drug/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "carsgen-therapeutics-corporation-686504-07262024",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/carsgen-therapeutics-corporation-686504-07262024",
+  "postedDate": "2024-08-27",
+  "letterDate": "2024-07-26",
+  "company": "CARsgen Therapeutics Corporation",
+  "office": "Center for Biologics Evaluation and Research",
+  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "minland-texas-inc-687042-07232024",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/minland-texas-inc-687042-07232024",
+  "postedDate": "2024-08-27",
+  "letterDate": "2024-07-23",
+  "company": "Minland of Texas, Inc.",
+  "office": "Division of Southwest Imports",
+  "subject": "Foreign Supplier Verification Program (FSVP)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "eyepoint-pharmaceuticals-inc-679747-07122024",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eyepoint-pharmaceuticals-inc-679747-07122024",
+  "postedDate": "2024-08-27",
+  "letterDate": "2024-07-12",
+  "company": "EyePoint Pharmaceuticals, Inc.",
+  "office": "Office of Pharmaceutical Quality Operations Division I",
+  "subject": "CGMP/Drugs/Adulterated",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
   "id": "j-moniz-company-inc-689905-08072024",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/j-moniz-company-inc-689905-08072024",
   "postedDate": "2024-08-27",
@@ -17057,50 +17101,6 @@
   "company": "Berkeley Biologics, LLC, previously operating as Elutia, Inc. – Orthobiologics Business Unit, formerly Aziyo Biologics, Inc.",
   "office": "Center for Biologics Evaluation and Research (CBER)",
   "subject": "Deviations/CFR/Regulations for Human Cells, Tissues & Cellular Products (HCT/Ps)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "anumed-international-llc-674310-08202024",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/anumed-international-llc-674310-08202024",
-  "postedDate": "2024-08-27",
-  "letterDate": "2024-08-20",
-  "company": "AnuMed International, LLC",
-  "office": "Center for Drug Evaluation and Research (CDER)",
-  "subject": "Finished Pharmaceutical/Unapproved New Drug/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "carsgen-therapeutics-corporation-686504-07262024",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/carsgen-therapeutics-corporation-686504-07262024",
-  "postedDate": "2024-08-27",
-  "letterDate": "2024-07-26",
-  "company": "CARsgen Therapeutics Corporation",
-  "office": "Center for Biologics Evaluation and Research",
-  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "minland-texas-inc-687042-07232024",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/minland-texas-inc-687042-07232024",
-  "postedDate": "2024-08-27",
-  "letterDate": "2024-07-23",
-  "company": "Minland of Texas, Inc.",
-  "office": "Division of Southwest Imports",
-  "subject": "Foreign Supplier Verification Program (FSVP)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "eyepoint-pharmaceuticals-inc-679747-07122024",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eyepoint-pharmaceuticals-inc-679747-07122024",
-  "postedDate": "2024-08-27",
-  "letterDate": "2024-07-12",
-  "company": "EyePoint Pharmaceuticals, Inc.",
-  "office": "Office of Pharmaceutical Quality Operations Division I",
-  "subject": "CGMP/Drugs/Adulterated",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -18964,17 +18964,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "augustine-temperature-management-llc-671243-03212024",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/augustine-temperature-management-llc-671243-03212024",
-  "postedDate": "2024-05-07",
-  "letterDate": "2024-03-21",
-  "company": "Augustine Temperature Management, LLC",
-  "office": "Center for Devices and Radiological Health",
-  "subject": "Medical Device Reporting/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "bioptimal-international-678281-04032024",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/bioptimal-international-678281-04032024",
   "postedDate": "2024-05-07",
@@ -19092,6 +19081,17 @@
   "company": "Pingdingshan Tianjing Plant Albumen Co., Ltd.",
   "office": "Center for Food Safety and Applied Nutrition (CFSAN)",
   "subject": "CGMP/Food/Prepared, Packed or Held Under Insanitary Conditions/Adulterated",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "augustine-temperature-management-llc-671243-03212024",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/augustine-temperature-management-llc-671243-03212024",
+  "postedDate": "2024-05-07",
+  "letterDate": "2024-03-21",
+  "company": "Augustine Temperature Management, LLC",
+  "office": "Center for Devices and Radiological Health",
+  "subject": "Medical Device Reporting/Misbranded",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -19492,17 +19492,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "soulaire-corporation-675069-01292024",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/soulaire-corporation-675069-01292024",
-  "postedDate": "2024-04-16",
-  "letterDate": "2024-01-29",
-  "company": "Soulaire Corporation",
-  "office": "Center for Devices and Radiological Health",
-  "subject": "Investigational Device Exemptions (IDE)/Premarket Approval Application (PMA) Adulterated Device",
-  "responseDate": "",
-  "closeoutDate": "2026-08-31"
- },
- {
   "id": "appleton-city-feed-service-llc-662279-11012023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/appleton-city-feed-service-llc-662279-11012023",
   "postedDate": "2024-04-16",
@@ -19510,6 +19499,17 @@
   "company": "Appleton City Feed Service LLC",
   "office": "Division of Human and Animal Food Operations West II",
   "subject": "CGMP/Medicated Feeds/Adulterated",
+  "responseDate": "",
+  "closeoutDate": "2026-08-31"
+ },
+ {
+  "id": "soulaire-corporation-675069-01292024",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/soulaire-corporation-675069-01292024",
+  "postedDate": "2024-04-16",
+  "letterDate": "2024-01-29",
+  "company": "Soulaire Corporation",
+  "office": "Center for Devices and Radiological Health",
+  "subject": "Investigational Device Exemptions (IDE)/Premarket Approval Application (PMA) Adulterated Device",
   "responseDate": "",
   "closeoutDate": "2026-08-31"
  },
@@ -19532,17 +19532,6 @@
   "company": "Vape Dojo Corporate Headquarters",
   "office": "Center for Tobacco Products",
   "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "new-india-bazar-inc-677343-04012024",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/new-india-bazar-inc-677343-04012024",
-  "postedDate": "2024-04-09",
-  "letterDate": "2024-04-01",
-  "company": "New India Bazar, Inc.",
-  "office": "Division of West Coast Imports",
-  "subject": "Foreign Supplier Verification Program (FSVP)",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -19598,6 +19587,17 @@
   "company": "FirstCham Co., Ltd.",
   "office": "Center for Drug Evaluation and Research | CDER",
   "subject": "CGMP/Finished Pharmaceuticals/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "new-india-bazar-inc-677343-04012024",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/new-india-bazar-inc-677343-04012024",
+  "postedDate": "2024-04-09",
+  "letterDate": "2024-04-01",
+  "company": "New India Bazar, Inc.",
+  "office": "Division of West Coast Imports",
+  "subject": "Foreign Supplier Verification Program (FSVP)",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -20581,17 +20581,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "inmar-supply-chain-solutions-llc-666158-01302024",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/inmar-supply-chain-solutions-llc-666158-01302024",
-  "postedDate": "2024-02-06",
-  "letterDate": "2024-01-30",
-  "company": "Inmar Supply Chain Solutions, LLC",
-  "office": "Division of Human and Animal Food Operations West III",
-  "subject": "CGMP/Manufacturing, Packing or Holding Human Food/Adulterated/Insanitary Conditions",
-  "responseDate": "",
-  "closeoutDate": "2024-11-04"
- },
- {
   "id": "nantong-furuida-packaging-products-co-ltd-667984-11172023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nantong-furuida-packaging-products-co-ltd-667984-11172023",
   "postedDate": "2024-02-06",
@@ -20634,6 +20623,17 @@
   "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
   "responseDate": "",
   "closeoutDate": ""
+ },
+ {
+  "id": "inmar-supply-chain-solutions-llc-666158-01302024",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/inmar-supply-chain-solutions-llc-666158-01302024",
+  "postedDate": "2024-02-06",
+  "letterDate": "2024-01-30",
+  "company": "Inmar Supply Chain Solutions, LLC",
+  "office": "Division of Human and Animal Food Operations West III",
+  "subject": "CGMP/Manufacturing, Packing or Holding Human Food/Adulterated/Insanitary Conditions",
+  "responseDate": "",
+  "closeoutDate": "2024-11-04"
  },
  {
   "id": "avalanche-distribution-llc-dba-avalanche-vapes-676579-01312024",
@@ -20790,39 +20790,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "grace-supply-inc-668552-01082024",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/grace-supply-inc-668552-01082024",
-  "postedDate": "2024-01-30",
-  "letterDate": "2024-01-08",
-  "company": "Grace Supply Inc.",
-  "office": "Division of Southwest Imports",
-  "subject": "Foreign Supplier Verification Program (FSVP)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "cavevi-naturals-llc-666694-11082023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cavevi-naturals-llc-666694-11082023",
-  "postedDate": "2024-01-30",
-  "letterDate": "2023-11-08",
-  "company": "Cavevi Naturals LLC",
-  "office": "Division of Southwest Imports",
-  "subject": "Foreign Supplier Verification Program (FSVP)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "s-j-international-enterprises-public-company-limited-668482-01262024",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/s-j-international-enterprises-public-company-limited-668482-01262024",
-  "postedDate": "2024-01-30",
-  "letterDate": "2024-01-26",
-  "company": "S & J International Enterprises Public Company Limited",
-  "office": "Center for Drug Evaluation and Research | CDER",
-  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "marion-mullet-farm-665227-11282023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/marion-mullet-farm-665227-11282023",
   "postedDate": "2024-01-30",
@@ -20885,6 +20852,39 @@
   "company": "JJR Global Inc.",
   "office": "Division of Southwest Imports",
   "subject": "Foreign Supplier Verification Program (FSVP)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "grace-supply-inc-668552-01082024",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/grace-supply-inc-668552-01082024",
+  "postedDate": "2024-01-30",
+  "letterDate": "2024-01-08",
+  "company": "Grace Supply Inc.",
+  "office": "Division of Southwest Imports",
+  "subject": "Foreign Supplier Verification Program (FSVP)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "cavevi-naturals-llc-666694-11082023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cavevi-naturals-llc-666694-11082023",
+  "postedDate": "2024-01-30",
+  "letterDate": "2023-11-08",
+  "company": "Cavevi Naturals LLC",
+  "office": "Division of Southwest Imports",
+  "subject": "Foreign Supplier Verification Program (FSVP)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "s-j-international-enterprises-public-company-limited-668482-01262024",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/s-j-international-enterprises-public-company-limited-668482-01262024",
+  "postedDate": "2024-01-30",
+  "letterDate": "2024-01-26",
+  "company": "S & J International Enterprises Public Company Limited",
+  "office": "Center for Drug Evaluation and Research | CDER",
+  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -21010,6 +21010,28 @@
   "closeoutDate": ""
  },
  {
+  "id": "prime-lab-llc-667057-01022024",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/prime-lab-llc-667057-01022024",
+  "postedDate": "2024-01-09",
+  "letterDate": "2024-01-02",
+  "company": "Prime Lab LLC",
+  "office": "Office of Pharmaceutical Quality",
+  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "curexa-east-llc-dba-curexa-663403-09132023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/curexa-east-llc-dba-curexa-663403-09132023",
+  "postedDate": "2024-01-09",
+  "letterDate": "2023-09-13",
+  "company": "Curexa – East, LLC dba Curexa",
+  "office": "Office of Pharmaceutical Quality",
+  "subject": "Compounding Pharmacy/Adulterated Drug Products",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
   "id": "jeffrey-w-taub-mdchildrens-hospital-michigan-674545-12192023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jeffrey-w-taub-mdchildrens-hospital-michigan-674545-12192023",
   "postedDate": "2024-01-09",
@@ -21061,28 +21083,6 @@
   "company": "MiMedx Group, Inc.",
   "office": "Center for Biologics Evaluation and Research (CBER)",
   "subject": "Deviations/CFR/Regulations for Human Cells, Tissues & Cellular Products (HCT/Ps)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "prime-lab-llc-667057-01022024",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/prime-lab-llc-667057-01022024",
-  "postedDate": "2024-01-09",
-  "letterDate": "2024-01-02",
-  "company": "Prime Lab LLC",
-  "office": "Office of Pharmaceutical Quality",
-  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "curexa-east-llc-dba-curexa-663403-09132023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/curexa-east-llc-dba-curexa-663403-09132023",
-  "postedDate": "2024-01-09",
-  "letterDate": "2023-09-13",
-  "company": "Curexa – East, LLC dba Curexa",
-  "office": "Office of Pharmaceutical Quality",
-  "subject": "Compounding Pharmacy/Adulterated Drug Products",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -21494,17 +21494,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "vape-closeouts-671583-12122023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vape-closeouts-671583-12122023",
-  "postedDate": "2023-12-13",
-  "letterDate": "2023-12-12",
-  "company": "Vape Closeouts",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "district-vape-supply-llc-dba-vapemasterz-673299-12122023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/district-vape-supply-llc-dba-vapemasterz-673299-12122023",
   "postedDate": "2023-12-13",
@@ -21516,22 +21505,22 @@
   "closeoutDate": ""
  },
  {
-  "id": "huff-vape-llc-dba-huff-vape-673309-12122023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/huff-vape-llc-dba-huff-vape-673309-12122023",
+  "id": "vape-closeouts-671583-12122023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vape-closeouts-671583-12122023",
   "postedDate": "2023-12-13",
   "letterDate": "2023-12-12",
-  "company": "Huff Vape LLC d/b/a Huff Vape",
+  "company": "Vape Closeouts",
   "office": "Center for Tobacco Products",
   "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
   "responseDate": "",
   "closeoutDate": ""
  },
  {
-  "id": "vape-hoop-673327-12122023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vape-hoop-673327-12122023",
+  "id": "huff-vape-llc-dba-huff-vape-673309-12122023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/huff-vape-llc-dba-huff-vape-673309-12122023",
   "postedDate": "2023-12-13",
   "letterDate": "2023-12-12",
-  "company": "Vape Hoop",
+  "company": "Huff Vape LLC d/b/a Huff Vape",
   "office": "Center for Tobacco Products",
   "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
   "responseDate": "",
@@ -21560,22 +21549,11 @@
   "closeoutDate": ""
  },
  {
-  "id": "vapes-xpress-llc-673325-12122023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vapes-xpress-llc-673325-12122023",
+  "id": "vape-hoop-673327-12122023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vape-hoop-673327-12122023",
   "postedDate": "2023-12-13",
   "letterDate": "2023-12-12",
-  "company": "Vapes Xpress LLC",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "m-n-t-llc-dba-zmarksthespot-673305-12122023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/m-n-t-llc-dba-zmarksthespot-673305-12122023",
-  "postedDate": "2023-12-13",
-  "letterDate": "2023-12-12",
-  "company": "M N T LLC d/b/a ZMARKSTHESPOT",
+  "company": "Vape Hoop",
   "office": "Center for Tobacco Products",
   "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
   "responseDate": "",
@@ -21609,6 +21587,28 @@
   "postedDate": "2023-12-13",
   "letterDate": "2023-12-12",
   "company": "The Smoky Box LLC",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "vapes-xpress-llc-673325-12122023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vapes-xpress-llc-673325-12122023",
+  "postedDate": "2023-12-13",
+  "letterDate": "2023-12-12",
+  "company": "Vapes Xpress LLC",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "m-n-t-llc-dba-zmarksthespot-673305-12122023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/m-n-t-llc-dba-zmarksthespot-673305-12122023",
+  "postedDate": "2023-12-13",
+  "letterDate": "2023-12-12",
+  "company": "M N T LLC d/b/a ZMARKSTHESPOT",
   "office": "Center for Tobacco Products",
   "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
   "responseDate": "",
@@ -21725,17 +21725,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "shenzhen-freemax-technology-co-ltd-dba-freemaxvape-672195-11212023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/shenzhen-freemax-technology-co-ltd-dba-freemaxvape-672195-11212023",
-  "postedDate": "2023-11-28",
-  "letterDate": "2023-11-21",
-  "company": "Shenzhen FreeMax Technology Co., Ltd. d/b/a FreeMaxVape",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "dr-bernes-whole-health-products-665456-11222023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dr-bernes-whole-health-products-665456-11222023",
   "postedDate": "2023-11-28",
@@ -21763,6 +21752,17 @@
   "postedDate": "2023-11-28",
   "letterDate": "2023-11-21",
   "company": "Shenzhen IJOY Technology Co., LTD.",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "shenzhen-freemax-technology-co-ltd-dba-freemaxvape-672195-11212023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/shenzhen-freemax-technology-co-ltd-dba-freemaxvape-672195-11212023",
+  "postedDate": "2023-11-28",
+  "letterDate": "2023-11-21",
+  "company": "Shenzhen FreeMax Technology Co., Ltd. d/b/a FreeMaxVape",
   "office": "Center for Tobacco Products",
   "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
   "responseDate": "",
@@ -22154,6 +22154,17 @@
   "closeoutDate": ""
  },
  {
+  "id": "vapeotine-671214-11082023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vapeotine-671214-11082023",
+  "postedDate": "2023-11-09",
+  "letterDate": "2023-11-08",
+  "company": "VapeOtine",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
   "id": "vape-spot-671215-11082023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vape-spot-671215-11082023",
   "postedDate": "2023-11-09",
@@ -22176,17 +22187,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "vapeotine-671214-11082023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vapeotine-671214-11082023",
-  "postedDate": "2023-11-09",
-  "letterDate": "2023-11-08",
-  "company": "VapeOtine",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "top-notch-smoke-shop-llc-671216-11082023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/top-notch-smoke-shop-llc-671216-11082023",
   "postedDate": "2023-11-09",
@@ -22198,22 +22198,22 @@
   "closeoutDate": ""
  },
  {
-  "id": "vaporama-671213-11082023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vaporama-671213-11082023",
+  "id": "online-guru-llc-dba-vapor-puffs-671212-11082023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/online-guru-llc-dba-vapor-puffs-671212-11082023",
   "postedDate": "2023-11-09",
   "letterDate": "2023-11-08",
-  "company": "Vaporama",
+  "company": "Online Guru, LLC d/b/a Vapor Puffs",
   "office": "Center for Tobacco Products",
   "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
   "responseDate": "",
   "closeoutDate": ""
  },
  {
-  "id": "online-guru-llc-dba-vapor-puffs-671212-11082023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/online-guru-llc-dba-vapor-puffs-671212-11082023",
+  "id": "vaporama-671213-11082023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vaporama-671213-11082023",
   "postedDate": "2023-11-09",
   "letterDate": "2023-11-08",
-  "company": "Online Guru, LLC d/b/a Vapor Puffs",
+  "company": "Vaporama",
   "office": "Center for Tobacco Products",
   "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
   "responseDate": "",
@@ -22238,6 +22238,17 @@
   "company": "Nic Nac Naturals, LLC",
   "office": "Center for Tobacco Products",
   "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "neurotris-inc-dba-a1-engineering-659244-10272023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/neurotris-inc-dba-a1-engineering-659244-10272023",
+  "postedDate": "2023-11-07",
+  "letterDate": "2023-10-27",
+  "company": "Neurotris, Inc. dba A1 Engineering",
+  "office": "Center for Devices and Radiological Health",
+  "subject": "Medical Device/Adulterated/Misbranded/Lacks PMA and/or 510(k)",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -22284,17 +22295,6 @@
   "subject": "CGMP/Animal Food/Adulterated",
   "responseDate": "",
   "closeoutDate": "2025-08-12"
- },
- {
-  "id": "neurotris-inc-dba-a1-engineering-659244-10272023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/neurotris-inc-dba-a1-engineering-659244-10272023",
-  "postedDate": "2023-11-07",
-  "letterDate": "2023-10-27",
-  "company": "Neurotris, Inc. dba A1 Engineering",
-  "office": "Center for Devices and Radiological Health",
-  "subject": "Medical Device/Adulterated/Misbranded/Lacks PMA and/or 510(k)",
-  "responseDate": "",
-  "closeoutDate": ""
  },
  {
   "id": "acrostak-schweiz-ag-668948-10312023",
@@ -22627,6 +22627,28 @@
   "closeoutDate": ""
  },
  {
+  "id": "mkk-imports-660814-08282023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mkk-imports-660814-08282023",
+  "postedDate": "2023-10-10",
+  "letterDate": "2023-08-28",
+  "company": "MKK Imports",
+  "office": "Division of West Coast Imports",
+  "subject": "Foreign Supplier Verification Program (FSVP)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "abiomed-inc-663150-09192023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/abiomed-inc-663150-09192023",
+  "postedDate": "2023-10-10",
+  "letterDate": "2023-09-19",
+  "company": "Abiomed Inc.",
+  "office": "Division of Medical Device and Radiological Health Operations East",
+  "subject": "CGMP/QSR/Medical Devices/PMA/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
   "id": "antonio-e-blanco-mdvista-health-research-llc-668519-09262023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/antonio-e-blanco-mdvista-health-research-llc-668519-09262023",
   "postedDate": "2023-10-10",
@@ -22722,28 +22744,6 @@
   "company": "Kari-Fresh LLC",
   "office": "Division of Southwest Imports",
   "subject": "Foreign Supplier Verification Program (FSVP)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "mkk-imports-660814-08282023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mkk-imports-660814-08282023",
-  "postedDate": "2023-10-10",
-  "letterDate": "2023-08-28",
-  "company": "MKK Imports",
-  "office": "Division of West Coast Imports",
-  "subject": "Foreign Supplier Verification Program (FSVP)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "abiomed-inc-663150-09192023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/abiomed-inc-663150-09192023",
-  "postedDate": "2023-10-10",
-  "letterDate": "2023-09-19",
-  "company": "Abiomed Inc.",
-  "office": "Division of Medical Device and Radiological Health Operations East",
-  "subject": "CGMP/QSR/Medical Devices/PMA/Adulterated/Misbranded",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -23870,6 +23870,83 @@
   "closeoutDate": ""
  },
  {
+  "id": "molluscumaway-llc-650100-08182023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/molluscumaway-llc-650100-08182023",
+  "postedDate": "2023-08-22",
+  "letterDate": "2023-08-18",
+  "company": "Molluscumaway LLC",
+  "office": "Center for Drug Evaluation and Research | CDER",
+  "subject": "Unapproved New Drugs/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "molluscumrx-inc-648457-08182023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/molluscumrx-inc-648457-08182023",
+  "postedDate": "2023-08-22",
+  "letterDate": "2023-08-18",
+  "company": "MolluscumRx, Inc.",
+  "office": "Center for Drug Evaluation and Research | CDER",
+  "subject": "Unapproved New Drugs/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "natures-innovation-inc-648560-08182023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/natures-innovation-inc-648560-08182023",
+  "postedDate": "2023-08-22",
+  "letterDate": "2023-08-18",
+  "company": "Nature’s Innovation, Inc.",
+  "office": "Center for Drug Evaluation and Research | CDER",
+  "subject": "Unapproved New Drugs/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "thrasio-llc-dba-zymaderm-649788-08182023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/thrasio-llc-dba-zymaderm-649788-08182023",
+  "postedDate": "2023-08-22",
+  "letterDate": "2023-08-18",
+  "company": "Thrasio, LLC D/B/A ZymaDerm",
+  "office": "Center for Drug Evaluation and Research | CDER",
+  "subject": "Unapproved New Drugs/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "walmart-inc-648620-08182023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/walmart-inc-648620-08182023",
+  "postedDate": "2023-08-22",
+  "letterDate": "2023-08-18",
+  "company": "Walmart, Inc",
+  "office": "Center for Drug Evaluation and Research | CDER",
+  "subject": "Unapproved New Drugs/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "king-systems-corp-dba-ambu-inc-661617-08162023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/king-systems-corp-dba-ambu-inc-661617-08162023",
+  "postedDate": "2023-08-22",
+  "letterDate": "2023-08-16",
+  "company": "King Systems Corp. dba Ambu, Inc.",
+  "office": "Center for Devices and Radiological Health",
+  "subject": "CGMP/QSR/Medical Devices/PMA/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": "2025-06-16"
+ },
+ {
+  "id": "angela-m-stupi-md-665471-08082023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/angela-m-stupi-md-665471-08082023",
+  "postedDate": "2023-08-22",
+  "letterDate": "2023-08-08",
+  "company": "Angela M. Stupi, M.D.",
+  "office": "Center for Drug Evaluation and Research | CDER",
+  "subject": "Clinical Investigator",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
   "id": "lone-pine-farm-654161-06262023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/lone-pine-farm-654161-06262023",
   "postedDate": "2023-08-22",
@@ -23980,83 +24057,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "molluscumaway-llc-650100-08182023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/molluscumaway-llc-650100-08182023",
-  "postedDate": "2023-08-22",
-  "letterDate": "2023-08-18",
-  "company": "Molluscumaway LLC",
-  "office": "Center for Drug Evaluation and Research | CDER",
-  "subject": "Unapproved New Drugs/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "molluscumrx-inc-648457-08182023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/molluscumrx-inc-648457-08182023",
-  "postedDate": "2023-08-22",
-  "letterDate": "2023-08-18",
-  "company": "MolluscumRx, Inc.",
-  "office": "Center for Drug Evaluation and Research | CDER",
-  "subject": "Unapproved New Drugs/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "natures-innovation-inc-648560-08182023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/natures-innovation-inc-648560-08182023",
-  "postedDate": "2023-08-22",
-  "letterDate": "2023-08-18",
-  "company": "Nature’s Innovation, Inc.",
-  "office": "Center for Drug Evaluation and Research | CDER",
-  "subject": "Unapproved New Drugs/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "thrasio-llc-dba-zymaderm-649788-08182023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/thrasio-llc-dba-zymaderm-649788-08182023",
-  "postedDate": "2023-08-22",
-  "letterDate": "2023-08-18",
-  "company": "Thrasio, LLC D/B/A ZymaDerm",
-  "office": "Center for Drug Evaluation and Research | CDER",
-  "subject": "Unapproved New Drugs/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "walmart-inc-648620-08182023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/walmart-inc-648620-08182023",
-  "postedDate": "2023-08-22",
-  "letterDate": "2023-08-18",
-  "company": "Walmart, Inc",
-  "office": "Center for Drug Evaluation and Research | CDER",
-  "subject": "Unapproved New Drugs/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "king-systems-corp-dba-ambu-inc-661617-08162023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/king-systems-corp-dba-ambu-inc-661617-08162023",
-  "postedDate": "2023-08-22",
-  "letterDate": "2023-08-16",
-  "company": "King Systems Corp. dba Ambu, Inc.",
-  "office": "Center for Devices and Radiological Health",
-  "subject": "CGMP/QSR/Medical Devices/PMA/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": "2025-06-16"
- },
- {
-  "id": "angela-m-stupi-md-665471-08082023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/angela-m-stupi-md-665471-08082023",
-  "postedDate": "2023-08-22",
-  "letterDate": "2023-08-08",
-  "company": "Angela M. Stupi, M.D.",
-  "office": "Center for Drug Evaluation and Research | CDER",
-  "subject": "Clinical Investigator",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "amazoncom-inc-649056-08182023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/amazoncom-inc-649056-08182023",
   "postedDate": "2023-08-22",
@@ -24101,39 +24101,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "denison-pharmaceuticals-llc-654226-07262023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/denison-pharmaceuticals-llc-654226-07262023",
-  "postedDate": "2023-08-15",
-  "letterDate": "2023-07-26",
-  "company": "Denison Pharmaceuticals, LLC",
-  "office": "Division of Pharmaceutical Quality Operations I",
-  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "laavo-clean-sa-de-cv-646574-08072023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/laavo-clean-sa-de-cv-646574-08072023",
-  "postedDate": "2023-08-15",
-  "letterDate": "2023-08-07",
-  "company": "Laavo Clean, S.A. de C.V.",
-  "office": "Center for Drug Evaluation and Research | CDER",
-  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "integra-lifesciences-corporation-660960-07172023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/integra-lifesciences-corporation-660960-07172023",
-  "postedDate": "2023-08-15",
-  "letterDate": "2023-07-17",
-  "company": "Integra LifeSciences Corporation",
-  "office": "Division of Medical Device and Radiological Health Division I",
-  "subject": "CGMP/QSR/Medical Devices/Adulterated",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "stpca-inc-dba-sun-ten-laboratories-645336-04072023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/stpca-inc-dba-sun-ten-laboratories-645336-04072023",
   "postedDate": "2023-08-15",
@@ -24174,6 +24141,39 @@
   "company": "ALVA-AMCO Pharmacal Companies, LLC",
   "office": "Office of Unapproved Drugs and Labeling Compliance",
   "subject": "Unapproved New Drugs/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "denison-pharmaceuticals-llc-654226-07262023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/denison-pharmaceuticals-llc-654226-07262023",
+  "postedDate": "2023-08-15",
+  "letterDate": "2023-07-26",
+  "company": "Denison Pharmaceuticals, LLC",
+  "office": "Division of Pharmaceutical Quality Operations I",
+  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "laavo-clean-sa-de-cv-646574-08072023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/laavo-clean-sa-de-cv-646574-08072023",
+  "postedDate": "2023-08-15",
+  "letterDate": "2023-08-07",
+  "company": "Laavo Clean, S.A. de C.V.",
+  "office": "Center for Drug Evaluation and Research | CDER",
+  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "integra-lifesciences-corporation-660960-07172023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/integra-lifesciences-corporation-660960-07172023",
+  "postedDate": "2023-08-15",
+  "letterDate": "2023-07-17",
+  "company": "Integra LifeSciences Corporation",
+  "office": "Division of Medical Device and Radiological Health Division I",
+  "subject": "CGMP/QSR/Medical Devices/Adulterated",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -25960,6 +25960,39 @@
   "closeoutDate": ""
  },
  {
+  "id": "sorcerzcom-656021-04192023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/sorcerzcom-656021-04192023",
+  "postedDate": "2023-05-16",
+  "letterDate": "2023-04-19",
+  "company": "Sorcerz.com",
+  "office": "Center for Drug Evaluation and Research | CDER",
+  "subject": "Notice of Unlawful Sale of Unapproved Drugs to United States Consumers Over the Internet",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "garys-cheesecakes-fine-desserts-654471-04282023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/garys-cheesecakes-fine-desserts-654471-04282023",
+  "postedDate": "2023-05-16",
+  "letterDate": "2023-04-28",
+  "company": "Gary’s Cheesecakes & Fine Desserts",
+  "office": "Division of Human and Animal Food Operations East V",
+  "subject": "CGMP/Food/Prepared, Packed or Held Under Insanitary Conditions/Adulterated",
+  "responseDate": "",
+  "closeoutDate": "2023-11-17"
+ },
+ {
+  "id": "islim-llc-655819-05032023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/islim-llc-655819-05032023",
+  "postedDate": "2023-05-16",
+  "letterDate": "2023-05-03",
+  "company": "iSlim, LLC",
+  "office": "Division of Pharmaceutical Quality Operations II",
+  "subject": "Unapproved New Drugs/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
   "id": "califa-imports-inc-607634-05042023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/califa-imports-inc-607634-05042023",
   "postedDate": "2023-05-16",
@@ -26011,39 +26044,6 @@
   "company": "Pharmedica USA, LLC",
   "office": "Division of Pharmaceutical Quality Operations IV",
   "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "sorcerzcom-656021-04192023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/sorcerzcom-656021-04192023",
-  "postedDate": "2023-05-16",
-  "letterDate": "2023-04-19",
-  "company": "Sorcerz.com",
-  "office": "Center for Drug Evaluation and Research | CDER",
-  "subject": "Notice of Unlawful Sale of Unapproved Drugs to United States Consumers Over the Internet",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "garys-cheesecakes-fine-desserts-654471-04282023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/garys-cheesecakes-fine-desserts-654471-04282023",
-  "postedDate": "2023-05-16",
-  "letterDate": "2023-04-28",
-  "company": "Gary’s Cheesecakes & Fine Desserts",
-  "office": "Division of Human and Animal Food Operations East V",
-  "subject": "CGMP/Food/Prepared, Packed or Held Under Insanitary Conditions/Adulterated",
-  "responseDate": "",
-  "closeoutDate": "2023-11-17"
- },
- {
-  "id": "islim-llc-655819-05032023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/islim-llc-655819-05032023",
-  "postedDate": "2023-05-16",
-  "letterDate": "2023-05-03",
-  "company": "iSlim, LLC",
-  "office": "Division of Pharmaceutical Quality Operations II",
-  "subject": "Unapproved New Drugs/Misbranded",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -26169,39 +26169,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "pharmaplast-sae-648883-04132023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pharmaplast-sae-648883-04132023",
-  "postedDate": "2023-04-25",
-  "letterDate": "2023-04-13",
-  "company": "Pharmaplast S.A.E.",
-  "office": "Center for Drug Evaluation and Research | CDER",
-  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "five-star-trading-il-inc-649717-03292023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/five-star-trading-il-inc-649717-03292023",
-  "postedDate": "2023-04-25",
-  "letterDate": "2023-03-29",
-  "company": "Five Star Trading IL, Inc.",
-  "office": "Division of Northern Border Imports",
-  "subject": "Foreign Supplier Verification Program (FSVP)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "pop-daddy-popcorn-llc-646807-03282023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pop-daddy-popcorn-llc-646807-03282023",
-  "postedDate": "2023-04-25",
-  "letterDate": "2023-03-28",
-  "company": "Pop Daddy Popcorn, LLC",
-  "office": "Division of Human and Animal Food Operations East VI",
-  "subject": "CGMP/Food/Prepared, Packed or Held Under Insanitary Conditions/Adulterated",
-  "responseDate": "",
-  "closeoutDate": "2024-02-12"
- },
- {
   "id": "spartan-enterprises-inc-dba-watershed-wellness-center-642030-03082023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/spartan-enterprises-inc-dba-watershed-wellness-center-642030-03082023",
   "postedDate": "2023-04-25",
@@ -26244,6 +26211,39 @@
   "subject": "Unapproved New Drugs/Misbranded",
   "responseDate": "",
   "closeoutDate": ""
+ },
+ {
+  "id": "pharmaplast-sae-648883-04132023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pharmaplast-sae-648883-04132023",
+  "postedDate": "2023-04-25",
+  "letterDate": "2023-04-13",
+  "company": "Pharmaplast S.A.E.",
+  "office": "Center for Drug Evaluation and Research | CDER",
+  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "five-star-trading-il-inc-649717-03292023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/five-star-trading-il-inc-649717-03292023",
+  "postedDate": "2023-04-25",
+  "letterDate": "2023-03-29",
+  "company": "Five Star Trading IL, Inc.",
+  "office": "Division of Northern Border Imports",
+  "subject": "Foreign Supplier Verification Program (FSVP)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "pop-daddy-popcorn-llc-646807-03282023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pop-daddy-popcorn-llc-646807-03282023",
+  "postedDate": "2023-04-25",
+  "letterDate": "2023-03-28",
+  "company": "Pop Daddy Popcorn, LLC",
+  "office": "Division of Human and Animal Food Operations East VI",
+  "subject": "CGMP/Food/Prepared, Packed or Held Under Insanitary Conditions/Adulterated",
+  "responseDate": "",
+  "closeoutDate": "2024-02-12"
  },
  {
   "id": "fuzion-vapor-llc-656635-04202023",
@@ -26675,6 +26675,39 @@
   "closeoutDate": ""
  },
  {
+  "id": "emmons-livestock-643463-02102023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/emmons-livestock-643463-02102023",
+  "postedDate": "2023-03-14",
+  "letterDate": "2023-02-10",
+  "company": "Emmons Livestock",
+  "office": "Division of Human and Animal Food Operations East V",
+  "subject": "Unapproved New Animal Drug Products",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "atlantic-management-resources-ltd-dba-claire-ellen-products-642082-01202023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/atlantic-management-resources-ltd-dba-claire-ellen-products-642082-01202023",
+  "postedDate": "2023-03-14",
+  "letterDate": "2023-01-20",
+  "company": "Atlantic Management Resources LTD dba. Claire Ellen Products",
+  "office": "Division of Pharmaceutical Quality Operations I",
+  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "b-j-group-641099-01192023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/b-j-group-641099-01192023",
+  "postedDate": "2023-03-14",
+  "letterDate": "2023-01-19",
+  "company": "B & J Group",
+  "office": "Division of Pharmaceutical Quality Operations I",
+  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
   "id": "maggie-jeffries-md-avanti-anesthesiology-llc-646498-03032023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/maggie-jeffries-md-avanti-anesthesiology-llc-646498-03032023",
   "postedDate": "2023-03-14",
@@ -26748,39 +26781,6 @@
   "company": "Primal Pet Foods, Inc.",
   "office": "Division of Human and Animal Food Operations West V",
   "subject": "CGMP/Food for Animals/Prepared, Packed or Held Under Insanitary Conditions/Adulterated",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "emmons-livestock-643463-02102023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/emmons-livestock-643463-02102023",
-  "postedDate": "2023-03-14",
-  "letterDate": "2023-02-10",
-  "company": "Emmons Livestock",
-  "office": "Division of Human and Animal Food Operations East V",
-  "subject": "Unapproved New Animal Drug Products",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "atlantic-management-resources-ltd-dba-claire-ellen-products-642082-01202023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/atlantic-management-resources-ltd-dba-claire-ellen-products-642082-01202023",
-  "postedDate": "2023-03-14",
-  "letterDate": "2023-01-20",
-  "company": "Atlantic Management Resources LTD dba. Claire Ellen Products",
-  "office": "Division of Pharmaceutical Quality Operations I",
-  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "b-j-group-641099-01192023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/b-j-group-641099-01192023",
-  "postedDate": "2023-03-14",
-  "letterDate": "2023-01-19",
-  "company": "B & J Group",
-  "office": "Division of Pharmaceutical Quality Operations I",
-  "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -27456,17 +27456,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "ooo-elanders-643068-01202023",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ooo-elanders-643068-01202023",
-  "postedDate": "2023-01-31",
-  "letterDate": "2023-01-20",
-  "company": "OOO “Elanders”",
-  "office": "Center for Food Safety and Applied Nutrition",
-  "subject": "Seafood HACCP/CGMP for Foods/Adulterated",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "kobayashi-healthcare-international-inc-637313-01272023",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/kobayashi-healthcare-international-inc-637313-01272023",
   "postedDate": "2023-01-31",
@@ -27485,6 +27474,17 @@
   "company": "Fei Fah Medical Manufacturing Pte. Ltd.",
   "office": "Center for Drug Evaluation and Research | CDER",
   "subject": "CGMP/Finished Pharmaceuticals/Adulterated",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "ooo-elanders-643068-01202023",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ooo-elanders-643068-01202023",
+  "postedDate": "2023-01-31",
+  "letterDate": "2023-01-20",
+  "company": "OOO “Elanders”",
+  "office": "Center for Food Safety and Applied Nutrition",
+  "subject": "Seafood HACCP/CGMP for Foods/Adulterated",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -28017,28 +28017,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "natures-way-farms-llc-641201-11212022",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/natures-way-farms-llc-641201-11212022",
-  "postedDate": "2022-12-20",
-  "letterDate": "2022-11-21",
-  "company": "Nature’s Way Farms, LLC",
-  "office": "Division of Southwest Imports",
-  "subject": "Foreign Supplier Verification Program (FSVP)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "nortec-quimica-sa-639894-12082022",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nortec-quimica-sa-639894-12082022",
-  "postedDate": "2022-12-20",
-  "letterDate": "2022-12-08",
-  "company": "Nortec Quimica SA",
-  "office": "Center for Drug Evaluation and Research | CDER",
-  "subject": "CGMP/Active Pharmaceutical Ingredient (API)/Adulterated",
-  "responseDate": "",
-  "closeoutDate": "2023-10-30"
- },
- {
   "id": "chs-incchs-river-plains-642790-11302022",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/chs-incchs-river-plains-642790-11302022",
   "postedDate": "2022-12-20",
@@ -28094,6 +28072,28 @@
   "closeoutDate": ""
  },
  {
+  "id": "natures-way-farms-llc-641201-11212022",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/natures-way-farms-llc-641201-11212022",
+  "postedDate": "2022-12-20",
+  "letterDate": "2022-11-21",
+  "company": "Nature’s Way Farms, LLC",
+  "office": "Division of Southwest Imports",
+  "subject": "Foreign Supplier Verification Program (FSVP)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "nortec-quimica-sa-639894-12082022",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nortec-quimica-sa-639894-12082022",
+  "postedDate": "2022-12-20",
+  "letterDate": "2022-12-08",
+  "company": "Nortec Quimica SA",
+  "office": "Center for Drug Evaluation and Research | CDER",
+  "subject": "CGMP/Active Pharmaceutical Ingredient (API)/Adulterated",
+  "responseDate": "",
+  "closeoutDate": "2023-10-30"
+ },
+ {
   "id": "dollar-tree-inc-629509-11082022",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dollar-tree-inc-629509-11082022",
   "postedDate": "2022-12-20",
@@ -28116,17 +28116,6 @@
   "closeoutDate": "2026-07-30"
  },
  {
-  "id": "vapor-e-cigarette-llc-646876-12152022",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vapor-e-cigarette-llc-646876-12152022",
-  "postedDate": "2022-12-15",
-  "letterDate": "2022-12-15",
-  "company": "Vapor E-Cigarette, L.L.C.",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "vape-king-inc-646625-12152022",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vape-king-inc-646625-12152022",
   "postedDate": "2022-12-15",
@@ -28138,23 +28127,34 @@
   "closeoutDate": ""
  },
  {
+  "id": "vapor-e-cigarette-llc-646876-12152022",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vapor-e-cigarette-llc-646876-12152022",
+  "postedDate": "2022-12-15",
+  "letterDate": "2022-12-15",
+  "company": "Vapor E-Cigarette, L.L.C.",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "thriftmaster-texas-llc-dba-thriftmaster-global-holdings-inc-and-tm-global-biosciences-llc-641057",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/thriftmaster-texas-llc-dba-thriftmaster-global-holdings-inc-and-tm-global-biosciences-llc-641057",
+  "postedDate": "2022-12-13",
+  "letterDate": "2022-12-05",
+  "company": "Thriftmaster Texas, LLC. d/b/a ThriftMaster Global Holdings, Inc. and TM Global Biosciences, LLC",
+  "office": "Center for Drug Evaluation and Research | CDER",
+  "subject": "Finished Pharmaceuticals/Unapproved New Drug/Misbranded/Adulterated Human Foods",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
   "id": "euphoria-fancy-food-inc-641801-11212022",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/euphoria-fancy-food-inc-641801-11212022",
   "postedDate": "2022-12-13",
   "letterDate": "2022-11-21",
   "company": "Euphoria Fancy Food Inc.",
   "office": "Division of Northeast Imports",
-  "subject": "Foreign Supplier Verification Program (FSVP)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "cecilia-alvarez-643706-11222022",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cecilia-alvarez-643706-11222022",
-  "postedDate": "2022-12-13",
-  "letterDate": "2022-11-22",
-  "company": "Cecilia Alvarez",
-  "office": "Division of Southwest Imports",
   "subject": "Foreign Supplier Verification Program (FSVP)",
   "responseDate": "",
   "closeoutDate": ""
@@ -28182,6 +28182,17 @@
   "closeoutDate": ""
  },
  {
+  "id": "cecilia-alvarez-643706-11222022",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/cecilia-alvarez-643706-11222022",
+  "postedDate": "2022-12-13",
+  "letterDate": "2022-11-22",
+  "company": "Cecilia Alvarez",
+  "office": "Division of Southwest Imports",
+  "subject": "Foreign Supplier Verification Program (FSVP)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
   "id": "gobwa-exotic-imports-inc-641031-11292022",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/gobwa-exotic-imports-inc-641031-11292022",
   "postedDate": "2022-12-13",
@@ -28189,17 +28200,6 @@
   "company": "Gobwa Exotic Imports Inc.",
   "office": "Division of Northeast Imports",
   "subject": "Foreign Supplier Verification Program (FSVP)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "thriftmaster-texas-llc-dba-thriftmaster-global-holdings-inc-and-tm-global-biosciences-llc-641057",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/thriftmaster-texas-llc-dba-thriftmaster-global-holdings-inc-and-tm-global-biosciences-llc-641057",
-  "postedDate": "2022-12-13",
-  "letterDate": "2022-12-05",
-  "company": "Thriftmaster Texas, LLC. d/b/a ThriftMaster Global Holdings, Inc. and TM Global Biosciences, LLC",
-  "office": "Center for Drug Evaluation and Research | CDER",
-  "subject": "Finished Pharmaceuticals/Unapproved New Drug/Misbranded/Adulterated Human Foods",
   "responseDate": "",
   "closeoutDate": ""
  },
@@ -29150,17 +29150,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "nicotine-river-llc-642589-10192022",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nicotine-river-llc-642589-10192022",
-  "postedDate": "2022-10-25",
-  "letterDate": "2022-10-19",
-  "company": "Nicotine River LLC",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "ragin-vapors-641871-10202022",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ragin-vapors-641871-10202022",
   "postedDate": "2022-10-25",
@@ -29172,17 +29161,6 @@
   "closeoutDate": "2024-09-16"
  },
  {
-  "id": "el-gordo-spices-llc-639957-09302022",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/el-gordo-spices-llc-639957-09302022",
-  "postedDate": "2022-10-25",
-  "letterDate": "2022-09-30",
-  "company": "El Gordo Spices, LLC",
-  "office": "Division of Human and Animal Food Operations West III",
-  "subject": "Seafood HACCP/CGMP for Foods/Adulterated/Insanitary Conditions",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "riteaid-corporation-643207-10192022",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/riteaid-corporation-643207-10192022",
   "postedDate": "2022-10-25",
@@ -29192,6 +29170,28 @@
   "subject": "Failure to Comply with Drug Listing Requirements/Misbranded",
   "responseDate": "",
   "closeoutDate": "2022-12-27"
+ },
+ {
+  "id": "nicotine-river-llc-642589-10192022",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nicotine-river-llc-642589-10192022",
+  "postedDate": "2022-10-25",
+  "letterDate": "2022-10-19",
+  "company": "Nicotine River LLC",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "el-gordo-spices-llc-639957-09302022",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/el-gordo-spices-llc-639957-09302022",
+  "postedDate": "2022-10-25",
+  "letterDate": "2022-09-30",
+  "company": "El Gordo Spices, LLC",
+  "office": "Division of Human and Animal Food Operations West III",
+  "subject": "Seafood HACCP/CGMP for Foods/Adulterated/Insanitary Conditions",
+  "responseDate": "",
+  "closeoutDate": ""
  },
  {
   "id": "nephron-sc-inc-634647-10112022",
@@ -39820,61 +39820,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "selamta-llc-613486-05072021",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/selamta-llc-613486-05072021",
-  "postedDate": "2021-05-18",
-  "letterDate": "2021-05-07",
-  "company": "Selamta LLC",
-  "office": "Division of Southeast Imports",
-  "subject": "Foreign Supplier Verification Program (FSVP)",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "iron-crow-llc-614673-05072021",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/iron-crow-llc-614673-05072021",
-  "postedDate": "2021-05-18",
-  "letterDate": "2021-05-07",
-  "company": "The Iron Crow LLC",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "central-iowa-electronic-cigarettes-inc-614670-05072021",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/central-iowa-electronic-cigarettes-inc-614670-05072021",
-  "postedDate": "2021-05-18",
-  "letterDate": "2021-05-07",
-  "company": "Central Iowa Electronic Cigarettes Inc",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "nicotine-nirvana-614671-05072021",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nicotine-nirvana-614671-05072021",
-  "postedDate": "2021-05-18",
-  "letterDate": "2021-05-07",
-  "company": "Nicotine Nirvana",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": "2021-06-07"
- },
- {
-  "id": "sema-international-inc-614691-05072021",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/sema-international-inc-614691-05072021",
-  "postedDate": "2021-05-18",
-  "letterDate": "2021-05-07",
-  "company": "Sema International Inc.",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": "2022-06-07"
- },
- {
   "id": "bio-botanica-incnatures-answer-inc-613479-05052021",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/bio-botanica-incnatures-answer-inc-613479-05052021",
   "postedDate": "2021-05-18",
@@ -39947,6 +39892,61 @@
   "letterDate": "2021-04-29",
   "company": "Wismettac Asian Foods, Inc.",
   "office": "Division of West Coast Imports",
+  "subject": "Foreign Supplier Verification Program (FSVP)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "iron-crow-llc-614673-05072021",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/iron-crow-llc-614673-05072021",
+  "postedDate": "2021-05-18",
+  "letterDate": "2021-05-07",
+  "company": "The Iron Crow LLC",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "central-iowa-electronic-cigarettes-inc-614670-05072021",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/central-iowa-electronic-cigarettes-inc-614670-05072021",
+  "postedDate": "2021-05-18",
+  "letterDate": "2021-05-07",
+  "company": "Central Iowa Electronic Cigarettes Inc",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "nicotine-nirvana-614671-05072021",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nicotine-nirvana-614671-05072021",
+  "postedDate": "2021-05-18",
+  "letterDate": "2021-05-07",
+  "company": "Nicotine Nirvana",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": "2021-06-07"
+ },
+ {
+  "id": "sema-international-inc-614691-05072021",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/sema-international-inc-614691-05072021",
+  "postedDate": "2021-05-18",
+  "letterDate": "2021-05-07",
+  "company": "Sema International Inc.",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": "2022-06-07"
+ },
+ {
+  "id": "selamta-llc-613486-05072021",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/selamta-llc-613486-05072021",
+  "postedDate": "2021-05-18",
+  "letterDate": "2021-05-07",
+  "company": "Selamta LLC",
+  "office": "Division of Southeast Imports",
   "subject": "Foreign Supplier Verification Program (FSVP)",
   "responseDate": "",
   "closeoutDate": ""
@@ -40205,15 +40205,15 @@
   "closeoutDate": ""
  },
  {
-  "id": "k-k-distribution-inc-612767-04152021",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/k-k-distribution-inc-612767-04152021",
+  "id": "proper-nutrition-inc-612435-04202021",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/proper-nutrition-inc-612435-04202021",
   "postedDate": "2021-04-27",
-  "letterDate": "2021-04-15",
-  "company": "K & K Distribution, Inc.",
-  "office": "Division of West Coast Imports",
-  "subject": "Foreign Supplier Verification Program (FSVP)",
+  "letterDate": "2021-04-20",
+  "company": "Proper Nutrition Inc.",
+  "office": "Human and Animal Food Division II East",
+  "subject": "New Drug/Misbranded",
   "responseDate": "",
-  "closeoutDate": ""
+  "closeoutDate": "2021-11-10"
  },
  {
   "id": "exela-pharma-sciences-llc-611316-04082021",
@@ -40315,15 +40315,15 @@
   "closeoutDate": ""
  },
  {
-  "id": "proper-nutrition-inc-612435-04202021",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/proper-nutrition-inc-612435-04202021",
+  "id": "k-k-distribution-inc-612767-04152021",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/k-k-distribution-inc-612767-04152021",
   "postedDate": "2021-04-27",
-  "letterDate": "2021-04-20",
-  "company": "Proper Nutrition Inc.",
-  "office": "Human and Animal Food Division II East",
-  "subject": "New Drug/Misbranded",
+  "letterDate": "2021-04-15",
+  "company": "K & K Distribution, Inc.",
+  "office": "Division of West Coast Imports",
+  "subject": "Foreign Supplier Verification Program (FSVP)",
   "responseDate": "",
-  "closeoutDate": "2021-11-10"
+  "closeoutDate": ""
  },
  {
   "id": "hou-fu-biotech-611644-jiangsu-co-ltd",
@@ -40733,6 +40733,17 @@
   "closeoutDate": ""
  },
  {
+  "id": "global-trade-bridge-corporation-612898-03252021",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/global-trade-bridge-corporation-612898-03252021",
+  "postedDate": "2021-03-30",
+  "letterDate": "2021-03-25",
+  "company": "Global Trade Bridge Corporation",
+  "office": "Division of Northeast Imports",
+  "subject": "Foreign Supplier Verification Program (FSVP)",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
   "id": "duoc-thao-tre-xanh-llc-611685-03162021",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/duoc-thao-tre-xanh-llc-611685-03162021",
   "postedDate": "2021-03-30",
@@ -40863,17 +40874,6 @@
   "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
   "responseDate": "",
   "closeoutDate": "2021-07-07"
- },
- {
-  "id": "global-trade-bridge-corporation-612898-03252021",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/global-trade-bridge-corporation-612898-03252021",
-  "postedDate": "2021-03-30",
-  "letterDate": "2021-03-25",
-  "company": "Global Trade Bridge Corporation",
-  "office": "Division of Northeast Imports",
-  "subject": "Foreign Supplier Verification Program (FSVP)",
-  "responseDate": "",
-  "closeoutDate": ""
  },
  {
   "id": "realistic-wireless-inc-dba-vintage-vapors-613812-03252021",
@@ -41074,72 +41074,6 @@
   "closeoutDate": ""
  },
  {
-  "id": "philosophers-stone-llc-613737-03122021",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/philosophers-stone-llc-613737-03122021",
-  "postedDate": "2021-03-12",
-  "letterDate": "2021-03-12",
-  "company": "The Philosopher's Stone, LLC",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": "2021-07-20"
- },
- {
-  "id": "clean-vape-613733-03122021",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/clean-vape-613733-03122021",
-  "postedDate": "2021-03-12",
-  "letterDate": "2021-03-12",
-  "company": "The Clean Vape",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": "2021-07-21"
- },
- {
-  "id": "tooters-vape-shop-613735-03122021",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tooters-vape-shop-613735-03122021",
-  "postedDate": "2021-03-12",
-  "letterDate": "2021-03-12",
-  "company": "Tooters Vape Shop",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "vapinusa-wi-llc-dba-vapinusa-613740-03122021",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vapinusa-wi-llc-dba-vapinusa-613740-03122021",
-  "postedDate": "2021-03-12",
-  "letterDate": "2021-03-12",
-  "company": "VapinUSA WI LLC d/b/a VapinUSA",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
-  "id": "revolution-vapor-llc-613743-03122021",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/revolution-vapor-llc-613743-03122021",
-  "postedDate": "2021-03-12",
-  "letterDate": "2021-03-12",
-  "company": "Revolution Vapor LLC",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": "2021-06-23"
- },
- {
-  "id": "dieselbycg-hometown-vape-lounge-613741-03122021",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dieselbycg-hometown-vape-lounge-613741-03122021",
-  "postedDate": "2021-03-12",
-  "letterDate": "2021-03-12",
-  "company": "Dieselbycg-Hometown Vape Lounge",
-  "office": "Center for Tobacco Products",
-  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
-  "responseDate": "",
-  "closeoutDate": ""
- },
- {
   "id": "boardwalk-elixir-llc-613738-03122021",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/boardwalk-elixir-llc-613738-03122021",
   "postedDate": "2021-03-12",
@@ -41215,6 +41149,72 @@
   "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
   "responseDate": "",
   "closeoutDate": "2022-09-14"
+ },
+ {
+  "id": "philosophers-stone-llc-613737-03122021",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/philosophers-stone-llc-613737-03122021",
+  "postedDate": "2021-03-12",
+  "letterDate": "2021-03-12",
+  "company": "The Philosopher's Stone, LLC",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": "2021-07-20"
+ },
+ {
+  "id": "clean-vape-613733-03122021",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/clean-vape-613733-03122021",
+  "postedDate": "2021-03-12",
+  "letterDate": "2021-03-12",
+  "company": "The Clean Vape",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": "2021-07-21"
+ },
+ {
+  "id": "tooters-vape-shop-613735-03122021",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tooters-vape-shop-613735-03122021",
+  "postedDate": "2021-03-12",
+  "letterDate": "2021-03-12",
+  "company": "Tooters Vape Shop",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "vapinusa-wi-llc-dba-vapinusa-613740-03122021",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vapinusa-wi-llc-dba-vapinusa-613740-03122021",
+  "postedDate": "2021-03-12",
+  "letterDate": "2021-03-12",
+  "company": "VapinUSA WI LLC d/b/a VapinUSA",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
+ },
+ {
+  "id": "revolution-vapor-llc-613743-03122021",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/revolution-vapor-llc-613743-03122021",
+  "postedDate": "2021-03-12",
+  "letterDate": "2021-03-12",
+  "company": "Revolution Vapor LLC",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": "2021-06-23"
+ },
+ {
+  "id": "dieselbycg-hometown-vape-lounge-613741-03122021",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dieselbycg-hometown-vape-lounge-613741-03122021",
+  "postedDate": "2021-03-12",
+  "letterDate": "2021-03-12",
+  "company": "Dieselbycg-Hometown Vape Lounge",
+  "office": "Center for Tobacco Products",
+  "subject": "Family Smoking Prevention and Tobacco Control Act/Adulterated/Misbranded",
+  "responseDate": "",
+  "closeoutDate": ""
  },
  {
   "id": "evelyn-lopez-brignoni-md-612542-03022021",
@@ -41316,6 +41316,17 @@
   "closeoutDate": "2025-03-31"
  },
  {
+  "id": "shenzhen-sunell-technology-corporation-613563-03042021",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/shenzhen-sunell-technology-corporation-613563-03042021",
+  "postedDate": "2021-03-04",
+  "letterDate": "2021-03-04",
+  "company": "Shenzhen Sunell Technology Corporation",
+  "office": "Center for Devices and Radiological Health",
+  "subject": "Adulterated and Misbranded Products Related to Coronavirus Disease 2019 (COVID-19)",
+  "responseDate": "",
+  "closeoutDate": "2023-07-27"
+ },
+ {
   "id": "thermavis-613564-03042021",
   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/thermavis-613564-03042021",
   "postedDate": "2021-03-04",
@@ -41391,17 +41402,6 @@
   "subject": "Adulterated and Misbranded Products Related to Coronavirus Disease 2019 (COVID-19)",
   "responseDate": "",
   "closeoutDate": ""
- },
- {
-  "id": "shenzhen-sunell-technology-corporation-613563-03042021",
-  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/shenzhen-sunell-technology-corporation-613563-03042021",
-  "postedDate": "2021-03-04",
-  "letterDate": "2021-03-04",
-  "company": "Shenzhen Sunell Technology Corporation",
-  "office": "Center for Devices and Radiological Health",
-  "subject": "Adulterated and Misbranded Products Related to Coronavirus Disease 2019 (COVID-19)",
-  "responseDate": "",
-  "closeoutDate": "2023-07-27"
  },
  {
   "id": "safalab-inc-611233-02182021",
