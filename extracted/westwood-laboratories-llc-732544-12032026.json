@@ -1,0 +1,83 @@
+{
+ "headlineKo": "OOS 반복 재시험·재작업, 정성용 표준품 정량 사용, 미승인 동물약",
+ "summaryKo": "FDA는 2026년 3월 18~26일 캘리포니아 Azusa의 Westwood Laboratories 제조소를 실사했고, CGMP 위반 3건(OOS·불만 조사 부적절, 실험실 관리·표준품 부적절, 전산시스템 접근통제·감사추적 미흡)을 지적했습니다. 실사 때 수거한 표시자료에서는 미승인 신규 동물용의약품 4품목, 미승인 OTC 신약 2품목, 부정표시 3품목도 확인됐습니다. 2026-04-23 회사 답변은 2024년 실사 뒤 약속한 내용과 같았고, 소급 검토 범위와 시판 제품 영향 평가, 일정·자원 계획이 빠져 부적절하다고 평가됐습니다. 이번 위반은 2024-04-17 warning letter와 2025-04-09 규제 회의에서 지적된 것과 같은 반복 위반입니다. FDA가 2026-08-05 시판 구충제 배치의 시장 회수를 권고하자 회사는 같은 날 Dogswell Pet Wormer를 자발적으로 리콜했고, FDA는 CGMP 컨설턴트 고용을 권고했습니다.",
+ "inspectionStart": "2026-03-18",
+ "inspectionEnd": "2026-03-26",
+ "facility": "710 S Ayon Ave., Azusa, CA 91702-5123",
+ "form483ResponseDate": "2026-04-23",
+ "violations": [
+  {
+   "no": 1,
+   "cfr": "21 CFR 211.192",
+   "area": "품질시스템",
+   "titleKo": "OOS·일탈·불만에 대한 철저한 조사 미실시",
+   "detailKo": "동물용 (비공개) 의약품 한 품목의 2024~2025년 배치에서 OOS 25건, 일탈 13건, 고객 불만 4건, 변경관리 22건이 나왔습니다. 2025년 조사 58건 중 28%가 이 품목과 관련됐습니다. 역가 OOS(최대 하한 대비 약 10% 미달)가 나오면 근본원인을 찾지 않고 주성분을 더 넣어 재작업해 출하하거나, 합격할 때까지 재시험해 출하했습니다(testing into compliance). 2025년 일탈 11건은 미생물 결과가 나오기 전에 벌크를 충전하거나 원료를 2차 표준품으로 쓰는 등 과학적 근거·위험평가가 없었습니다. 사망을 포함한 이상사례 불만 조사에서는 이전 OOS 이력을 빼고 합격 데이터만 보고했고, 보존품 재시험과 안정성 데이터 검토 없이 '제품이 원인 아님'으로 종결했습니다. 배치 간 공통점 평가도 하지 않았습니다.",
+   "responseKo": "소급 검토·트렌딩 약속이 2024년 실사 뒤 약속과 같았고, 2024년 실사 이전의 반복 OOS·일탈·불만·사망 등 중대 이상사례에 대한 소급 검토가 빠졌습니다. 시판 중인 제품에 대한 영향도 다루지 않아 부적절하다고 평가됐습니다. FDA는 사람용·동물용 의약품 전반의 OOS 조사 체계 개선 계획과 공정성능적격성평가(PPQ) 일정을 요구했습니다.",
+   "dataIntegrity": true
+  },
+  {
+   "no": 2,
+   "cfr": "21 CFR 211.160(b)",
+   "area": "시험·QC",
+   "titleKo": "과학적으로 타당한 실험실 관리·표준품 미확립",
+   "detailKo": "'정성용(Labeled for qualitative use)' USP 표준품과 2차 표준품으로 출하·안정성 정량시험을 했습니다. 2차 표준품은 완제품과 같은 원료 로트로 만든 경우도 있었고, FTIR 비교로만 특성을 확인했습니다. 1차 정량 표준품 대비 확인시험·순도·역가·불순물·잔류용매·유효기간 데이터가 없었습니다. 미생물 위탁시험기관은 보고서에 적힌 USP 방법이 아닌 변형 방법을 썼고, HPLC 정량시험에는 시험법에 없는 컬럼을 썼습니다. 시험법을 사용 전에 밸리데이션하지 않았습니다.",
+   "responseKo": "실험실 절차 개정, 표준품 적격성평가 프로그램 수립, 외부 전문가 검토를 약속했습니다. 그러나 같은 원료 로트로 만든 2차 표준품으로 완제품을 시험·출하한 것에 대한 과학적 근거를 제시하지 않았습니다.",
+   "dataIntegrity": false
+  },
+  {
+   "no": 3,
+   "cfr": "21 CFR 211.68(b)",
+   "area": "문서·데이터완전성",
+   "titleKo": "전산시스템 접근통제·감사추적 검토 미흡",
+   "detailKo": "FTIR·HPLC 소프트웨어에 직원별 개별 로그인이 없었습니다. 동물용 (비공개) 의약품을 출하하기 전에 HPLC 감사추적(audit trail)을 검토하지 않았습니다. FTIR 장비 로그북에는 설명 없이 데이터 런을 줄 그어 지운 흔적이 여러 곳 있어 기록이 불완전했습니다. 개별 로그인 부재와 감사추적 검토 미흡은 이전 실사에서도 지적된 반복 위반입니다.",
+   "responseKo": "실험실 관리와 데이터 완전성 프로그램 개선을 약속했지만 일정과 투입 자원을 정하지 않았습니다. 개선 효과 확인 계획과 독립적 검증 계획도 없어 부적절하다고 평가됐습니다. FDA는 제3자 지원을 받아 전산시스템 전반의 취약점을 평가하고 CAPA를 수립하라고 요구했습니다.",
+   "dataIntegrity": true
+  },
+  {
+   "no": 4,
+   "cfr": "FD&C Act 512(a), 501(a)(5)",
+   "area": "허가·표시",
+   "titleKo": "미승인 신규 동물용의약품 제조·유통",
+   "detailKo": "Dogswell® Pet Wormer, Chew + Heal Stop the Worms, Chew + Heal Stop the Diarrhea, Vetericyn® Triple Action Ear Treatment가 대상입니다. 표시에 회충 구제, 설사 완화, 외이염 관련 문구가 있어 동물 질병 치료용 의약품에 해당합니다. 그런데도 승인, 조건부 승인 또는 index listing을 받지 않아 512(a)상 안전하지 않은 의약품이고 501(a)(5)상 불량의약품으로 판단됐습니다.",
+   "responseKo": "",
+   "dataIntegrity": false
+  },
+  {
+   "no": 5,
+   "cfr": "FD&C Act 505(a), 301(d)",
+   "area": "허가·표시",
+   "titleKo": "OTC 모노그래프 부적합 미승인 신약 판매",
+   "detailKo": "CHAMOSYN Ointment with Manuka Honey는 피부보호제와 항문직장용제를 조합한 제품인데, M016과 M015 어느 쪽도 이 조합을 허용하지 않습니다. '손상된 피부 치유(heal irritated or damaged skin)' 표시도 허용되지 않은 효능입니다. Welmate Lidocaine 5% Cream Max Strength의 'Targets Nerves' 문구는 M015가 허용하지 않는 작용기전 표시입니다. 두 제품 모두 승인 신청서가 없어 미승인 신약으로 판단됐습니다.",
+   "responseKo": "",
+   "dataIntegrity": false
+  },
+  {
+   "no": 6,
+   "cfr": "FD&C Act 502(a), 502(f)(1), 502(f)(2), 502(ee)",
+   "area": "허가·표시",
+   "titleKo": "허위·오인 표시 및 사용법·경고 누락 부정표시",
+   "detailKo": "CHAMOSYN Ointment는 비활성 성분인 마누카 꿀을 제품명과 주표시면에 활성성분(산화아연)과 나란히 반복 강조해 효능을 과장했습니다(502(a), 21 CFR 201.10(c)(4)). Welmate Lidocaine 5% Roll-On Max Strength는 M015가 요구하는 사용 전 세정 지시가 빠졌고(502(f)(1)), 직장 내 사용 금지·알레르기 반응 경고도 빠졌습니다(502(f)(2)). 위 2개 제품과 Welmate Lidocaine 5% Cream Max Strength, 모두 3품목은 505G 요건을 충족하지 못해 502(ee)상 부정표시에도 해당합니다.",
+   "responseKo": "",
+   "dataIntegrity": false
+  }
+ ],
+ "flags": {
+  "importAlert": "",
+  "recall": true,
+  "consultantRecommended": true,
+  "productionSuspended": false,
+  "refusedInspection": false,
+  "postWarningMeeting": false
+ },
+ "keywordsKo": [
+  "OOS 조사",
+  "재시험을 통한 적합 판정(testing into compliance)",
+  "표준품 적격성",
+  "감사추적·개별 로그인",
+  "반복 위반",
+  "미승인 동물용의약품"
+ ],
+ "id": "westwood-laboratories-llc-732544-12032026",
+ "extractedAt": "2026-12-16T00:28:16Z",
+ "sourceChars": 37156
+}
